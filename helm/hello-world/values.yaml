@@ -1,0 +1,11 @@
+replicaCount: 2
+
+image:
+  repository: dzilberman7/hello-world
+  tag: "1"
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 5000
+  nodePort: 30081
